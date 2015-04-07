@@ -69,18 +69,18 @@ The following files and folders from the CodeWarrior project folder are not vers
 ### CodeWarrior file locking for safer version control
 The recommended process below has been extracted from [http://mcuoneclipse.com/2013/03/29/version-control-with-processor-expert-projects ](http://mcuoneclipse.com/2013/03/29/version-control-with-processor-expert-projects) and it is highly encouraged to be followed:
 
-_I recommend the following process to work with Processor Expert under version control in a team development environment, where multiple users might change the Processor Expert component settings:_
-
-_1) The developer who wants to make the change gets a ‘lock’ to the ProcessorExpert.pe file. Either through a lock in the version control system (if supported, e.g. in SVN), or by talking with the other developers._
-
-_2) He performs the change and closes the project to ensure the XML file is written to the disk._
-
-_3) He commits the change and re-opens the project in his workspace._
-
-_In order to avoid wrong update of the ProcessorExpert.pe, following needs to be done for a version control system ‘pull’:_
-
-_1) Close the Processor Expert projects (menu Project > Close Project) to ensure the settings are saved._
-
-_2) Do the ‘pull’. This will update the local files._
-
-_3) Re-open the Processor Expert project (menu Project > Open Project) to make sure the Processor Expert information gets loaded._
+>_I recommend the following process to work with Processor Expert under version control in a team development environment, where multiple users might change the Processor Expert component settings:_
+>
+>_1) The developer who wants to make the change gets a ‘lock’ to the ProcessorExpert.pe file. Either through a lock in the version control system (if supported, e.g. in SVN), or by talking with the other developers._
+>
+>_2) He performs the change and closes the project to ensure the XML file is written to the disk._
+>
+>_3) He commits the change and re-opens the project in his workspace._
+>
+>_In order to avoid wrong update of the ProcessorExpert.pe, following needs to be done for a version control system ‘pull’:_
+>
+>_1) Close the Processor Expert projects (menu Project > Close Project) to ensure the settings are saved._
+>
+>_2) Do the ‘pull’. This will update the local files._
+>
+>_3) Re-open the Processor Expert project (menu Project > Open Project) to make sure the Processor Expert information gets loaded._
